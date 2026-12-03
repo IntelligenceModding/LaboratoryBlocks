@@ -19,6 +19,13 @@ tasks.named('wrapper', Wrapper).configure {
 }
 
 repositories {
+    maven {
+        url = uri('../ArtemisCore/repo')
+        content {
+            includeModule 'de.artemis.artemiscore', 'artemiscore'
+        }
+    }
+
     exclusiveContent {
         forRepository {
             maven {
@@ -101,6 +108,7 @@ configurations {
 }
 
 dependencies {
+    implementation 'de.artemis.artemiscore:artemiscore:0.1-neoforge-mc1.21.1'
     implementation("maven.modrinth:fusion-connected-textures:${fusion_version}-neoforge-mc${fusion_minecraft_version}")
     localRuntime("mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}")
 }

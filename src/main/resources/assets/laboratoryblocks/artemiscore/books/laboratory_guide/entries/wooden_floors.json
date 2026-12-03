@@ -1,0 +1,20 @@
+{
+  "name": "Wooden Floors and Tiles",
+  "category": "laboratoryblocks:construction",
+  "icon": "laboratoryblocks:oak_laboratory_floor",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "artemiscore:spotlight",
+      "item": "laboratoryblocks:oak_laboratory_floor",
+      "title": "Changing the Wood",
+      "text": "Right-click a placed wooden laboratory floor or tile with planks of the species you want. In Survival, the swap uses one new plank and gives back one plank of the previous species."
+    },
+    {
+      "type": "artemiscore:spotlight",
+      "item": "laboratoryblocks:glowing_dark_spruce_laboratory_tiles",
+      "title": "Choosing a Species",
+      "text": "The swap works on regular, dark, and glowing wooden floors and tiles. Choose from oak, spruce, birch, dark oak, jungle, acacia, mangrove, cherry, bamboo, crimson, or warped."
+    }
+  ]
+}
