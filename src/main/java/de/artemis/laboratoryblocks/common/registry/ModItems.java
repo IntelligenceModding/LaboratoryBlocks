@@ -1,5 +1,6 @@
 package de.artemis.laboratoryblocks.common.registry;
 
+import de.artemis.artemiscore.book.GuideBookItem;
 import de.artemis.laboratoryblocks.LaboratoryBlocks;
 import de.artemis.laboratoryblocks.common.item.ConfigurationToolItem;
 import net.minecraft.world.item.Item;
@@ -27,6 +28,11 @@ public class ModItems {
 
     public static final DeferredItem<Item> IRON_SCREW = register("iron_screw",
             Item::new, UnaryOperator.identity());
+
+    public static final DeferredItem<GuideBookItem> LABORATORY_GUIDE = register("laboratory_guide",
+            properties -> new GuideBookItem(
+                    Identifier.fromNamespaceAndPath(LaboratoryBlocks.MOD_ID, "laboratory_guide"), properties),
+            properties -> properties.stacksTo(1));
 
     public static final DeferredItem<Item> GLOWSTONE_PARTICLES = register("glowstone_particles",
             Item::new, UnaryOperator.identity());
