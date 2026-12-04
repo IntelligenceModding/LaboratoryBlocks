@@ -52,7 +52,10 @@ public class ModLanguageProvider extends net.neoforged.neoforge.common.data.Lang
 
         for (var item : ModItems.ITEMS.getEntries()) {
             if (!generatedBlockIds.contains(item.getId())) {
-                add(item.get(), humanize(item.getId().getPath()));
+                String name = item.equals(ModItems.LABORATORY_GUIDE)
+                        ? "Laboratory Blocks Guide"
+                        : humanize(item.getId().getPath());
+                add(item.get(), name);
             }
         }
     }
