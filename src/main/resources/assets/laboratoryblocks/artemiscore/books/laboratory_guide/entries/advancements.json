@@ -1,0 +1,19 @@
+{
+  "name": "Laboratory Advancements",
+  "category": "laboratoryblocks:progress",
+  "icon": "laboratoryblocks:laboratory_vent",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "artemiscore:text",
+      "title": "Commissioning a Lab",
+      "text": "Open Advancements and select the Laboratory Blocks tab. Follow its branches as you gather materials, fit out your lab with glass and displays, make glowing blocks, and set up redstone-controlled fans."
+    },
+    {
+      "type": "artemiscore:relations",
+      "entries": [
+        "laboratoryblocks:soundtrack"
+      ]
+    }
+  ]
+}

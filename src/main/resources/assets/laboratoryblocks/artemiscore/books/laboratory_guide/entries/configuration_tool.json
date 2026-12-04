@@ -1,0 +1,19 @@
+{
+  "name": "Recovering Glowstone",
+  "category": "laboratoryblocks:lighting",
+  "icon": "laboratoryblocks:configuration_tool",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "artemiscore:recipe",
+      "recipe": "laboratoryblocks:configuration_tool",
+      "text": "Craft the Configuration Tool with iron, an Iron Screw, and orange wool."
+    },
+    {
+      "type": "artemiscore:spotlight",
+      "item": "laboratoryblocks:glowing_laboratory_block",
+      "title": "Remove the Glow",
+      "text": "Right-click a glowing laboratory block with the tool to return it to its unlit form. In Survival, this uses one point of tool durability and returns one Glowstone Particle."
+    }
+  ]
+}
