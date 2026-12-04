@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <strong>Fusion is REQUIRED. Minecraft will not launch with Laboratory Blocks installed unless Fusion is also installed.</strong>
+  <strong>ArtemisCore 0.1 or later is required on clients and dedicated servers. Fusion is required on clients.</strong>
 </p>
 
 <p align="center">
@@ -55,6 +55,10 @@
   &bull; Clear, wave, text, and quantum laboratory screens<br>
   &bull; Wooden laboratory floors and tiles in multiple wood types<br>
   &bull; Solid, mesh, and glass doors and trapdoors
+</p>
+
+<p align="center">
+  Craft the Laboratory Blocks Guide with a book and an Iron Screw, then right-click to open it. You can also find it in either Laboratory Blocks creative tab.
 </p>
 
 <p align="center">

@@ -21,6 +21,7 @@ public class ModCreativeModeTabs {
                     .icon(() -> ModBlocks.QUANTUM_LABORATORY_SCREEN.get().asItem().getDefaultInstance())
                     .title(Component.translatable("itemGroup.laboratoryblocks"))
                     .displayItems((parameters, output) -> {
+                        output.accept(ModItems.LABORATORY_GUIDE.get());
                         output.accept(ModItems.CONFIGURATION_TOOL.get());
                         output.accept(ModItems.IRON_SCREW.get());
                         output.accept(ModItems.GLOWSTONE_PARTICLES.get());
@@ -34,6 +35,7 @@ public class ModCreativeModeTabs {
         () -> CreativeModeTab.builder().icon(() -> ModBlocks.DARK_QUANTUM_LABORATORY_SCREEN.get().asItem().getDefaultInstance())
             .title(Component.translatable("itemGroup.laboratoryblocks.dark"))
             .displayItems((parameters, output) -> {
+                output.accept(ModItems.LABORATORY_GUIDE.get());
                 output.accept(ModItems.CONFIGURATION_TOOL.get());
                 output.accept(ModItems.IRON_SCREW.get());
                 output.accept(ModItems.GLOWSTONE_PARTICLES.get());

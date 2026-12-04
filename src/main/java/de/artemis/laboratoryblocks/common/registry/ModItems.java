@@ -1,7 +1,9 @@
 package de.artemis.laboratoryblocks.common.registry;
 
+import de.artemis.artemiscore.book.GuideBookItem;
 import de.artemis.laboratoryblocks.LaboratoryBlocks;
 import de.artemis.laboratoryblocks.common.item.ConfigurationToolItem;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.RecordItem;
 
@@ -43,4 +45,9 @@ public class ModItems {
 
     public static final RegistryObject<ConfigurationToolItem> CONFIGURATION_TOOL = register("configuration_tool",
             ConfigurationToolItem::new, properties -> properties.durability(640).rarity(Rarity.UNCOMMON));
+
+    public static final RegistryObject<GuideBookItem> LABORATORY_GUIDE = register("laboratory_guide",
+            properties -> new GuideBookItem(
+                    new ResourceLocation(LaboratoryBlocks.MOD_ID, "laboratory_guide"), properties),
+            properties -> properties.stacksTo(1));
 }

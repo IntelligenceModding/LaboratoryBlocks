@@ -19,6 +19,13 @@ tasks.named('wrapper', Wrapper).configure {
 }
 
 repositories {
+    maven {
+        url = uri('../ArtemisCore/repo')
+        content {
+            includeModule 'de.artemis.artemiscore', 'artemiscore'
+        }
+    }
+
     exclusiveContent {
         forRepository {
             maven {
@@ -97,6 +104,7 @@ legacyForge {
 }
 
 dependencies {
+    modImplementation 'de.artemis.artemiscore:artemiscore:0.1-forge-mc1.20.1'
     modImplementation("maven.modrinth:fusion-connected-textures:${fusion_version}-forge-mc${fusion_minecraft_version}")
     modRuntimeOnly("mezz.jei:jei-${minecraft_version}-forge:${jei_version}")
 }

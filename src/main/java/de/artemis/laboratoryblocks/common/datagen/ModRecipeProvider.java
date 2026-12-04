@@ -32,6 +32,12 @@ public class ModRecipeProvider extends RecipeProvider {
     @Override
     protected void buildRecipes(java.util.function.Consumer<net.minecraft.data.recipes.FinishedRecipe> recipeOutput) {
         this.output = recipeOutput;
+        net.minecraft.data.recipes.ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.LABORATORY_GUIDE.get())
+                .requires(Items.BOOK)
+                .requires(ModItems.IRON_SCREW.get())
+                .unlockedBy(getHasName(Items.BOOK), has(Items.BOOK))
+                .save(output);
+
         ModBlockPalettes.BLOCK_ORDER.stream().filter(pair -> pair.dark() != null).forEach(pair -> {
             net.minecraft.data.recipes.ShapelessRecipeBuilder.shapeless(RecipeCategory.BUILDING_BLOCKS, pair.dark().get(), 8)
                     .requires(pair.original().get(), 8)

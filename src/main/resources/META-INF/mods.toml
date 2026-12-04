@@ -28,6 +28,13 @@ ordering="NONE"
 side="BOTH"
 
 [[dependencies.${mod_id}]]
+modId="artemiscore"
+mandatory=true
+versionRange="[0.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
 modId="fusion"
 mandatory=true
 versionRange="${fusion_version_range}"
