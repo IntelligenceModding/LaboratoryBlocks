@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "laboratoryblocks:iron_screw"
+  ],
+  "result": {
+    "id": "laboratoryblocks:laboratory_guide"
+  }
+}

@@ -70,6 +70,7 @@ public class ModModelProvider extends ModelProvider {
     }
 
     private void registerFlatItemModels(ItemModelGenerators itemModels) {
+        itemModels.generateFlatItem(ModItems.LABORATORY_GUIDE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.IRON_SCREW.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.GLOWSTONE_PARTICLES.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.CONFIGURATION_TOOL.get(), ModelTemplates.FLAT_ITEM);
