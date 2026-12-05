@@ -1,0 +1,19 @@
+{
+  "name": "Regular and Dark Finishes",
+  "category": "laboratoryblocks:construction",
+  "icon": "laboratoryblocks:dark_laboratory_block",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "artemiscore:recipe",
+      "recipe": "laboratoryblocks:dark_laboratory_block",
+      "text": "Craft eight matching regular blocks with one black dye to make eight dark blocks. Use white dye to reverse the conversion."
+    },
+    {
+      "type": "artemiscore:spotlight",
+      "item": "laboratoryblocks:mixed_laboratory_tiles",
+      "title": "Choosing a Finish",
+      "text": "Regular and dark blocks each have a creative tab. Use matching finishes across large surfaces, then use gray or mixed tiles and pillars as accents."
+    }
+  ]
+}

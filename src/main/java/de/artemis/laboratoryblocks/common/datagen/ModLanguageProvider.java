@@ -61,7 +61,10 @@ public class ModLanguageProvider extends FabricLanguageProvider {
 
         for (var item : ModItems.ITEMS) {
             if (!generatedBlockIds.contains(item.getId())) {
-                builder.add(item.get(), humanize(item.getId().getPath()));
+                String name = item.equals(ModItems.LABORATORY_GUIDE)
+                        ? "Laboratory Blocks Guide"
+                        : humanize(item.getId().getPath());
+                builder.add(item.get(), name);
             }
         }
     }

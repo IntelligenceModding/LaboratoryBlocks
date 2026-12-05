@@ -1,0 +1,25 @@
+{
+  "name": "Vents and Fans",
+  "category": "laboratoryblocks:fixtures",
+  "icon": "laboratoryblocks:laboratory_fan_redstone_controlled",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "artemiscore:spotlight",
+      "item": "laboratoryblocks:laboratory_vent",
+      "title": "Airflow Fixtures",
+      "text": "Use vents and standard fans to dress ceilings, walls, and machinery. Use the redstone-controlled fan when you want a switchable animation."
+    },
+    {
+      "type": "artemiscore:recipe",
+      "recipe": "laboratoryblocks:laboratory_fan_redstone_controlled",
+      "text": "Power this fan with a lever or another redstone source to make it spin. Glowstone lighting stays on in the glowing variant even when the fan stops."
+    },
+    {
+      "type": "artemiscore:relations",
+      "entries": [
+        "laboratoryblocks:glowstone"
+      ]
+    }
+  ]
+}

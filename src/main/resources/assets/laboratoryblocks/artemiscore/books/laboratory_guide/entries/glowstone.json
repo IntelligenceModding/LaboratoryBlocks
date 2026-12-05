@@ -1,0 +1,25 @@
+{
+  "name": "Adding Light",
+  "category": "laboratoryblocks:lighting",
+  "icon": "laboratoryblocks:glowstone_particles",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "artemiscore:recipe",
+      "recipe": "laboratoryblocks:glowstone_particles",
+      "text": "One Glowstone Dust makes eight Glowstone Particles. Craft eight particles together to get one dust back."
+    },
+    {
+      "type": "artemiscore:spotlight",
+      "item": "laboratoryblocks:glowing_laboratory_block",
+      "title": "Light a Block",
+      "text": "Right-click a supported block with Glowstone Particles. In Survival, each block uses one particle. You can also craft glowing variants before placing them."
+    },
+    {
+      "type": "artemiscore:relations",
+      "entries": [
+        "laboratoryblocks:configuration_tool"
+      ]
+    }
+  ]
+}
