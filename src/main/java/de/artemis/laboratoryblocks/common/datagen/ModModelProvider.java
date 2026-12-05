@@ -31,6 +31,7 @@ public class ModModelProvider implements DataProvider {
     public @NotNull CompletableFuture<?> run(@NotNull CachedOutput output) {
         List<CompletableFuture<?>> futures = new ArrayList<>();
 
+        futures.addAll(saveFlatItem(output, "laboratory_guide"));
         futures.addAll(saveFlatItem(output, "iron_screw"));
         futures.addAll(saveFlatItem(output, "glowstone_particles"));
         futures.addAll(saveFlatItem(output, "music_disc_exploration"));

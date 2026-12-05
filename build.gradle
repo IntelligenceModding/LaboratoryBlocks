@@ -41,6 +41,12 @@ repositories {
         name = "Jared's Maven"
         url = "https://maven.blamejared.com/"
     }
+    maven {
+        url = uri('../ArtemisCore/repo')
+        content {
+            includeModule 'de.artemis.artemiscore', 'artemiscore'
+        }
+    }
 }
 
 configurations {
@@ -151,6 +157,7 @@ dependencies {
     minecraft "com.mojang:minecraft:${minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+    implementation "de.artemis.artemiscore:artemiscore:0.1-fabric-mc${minecraft_version}"
     implementation "maven.modrinth:fusion-connected-textures:${fusion_version}-fabric-mc${fusion_minecraft_version}"
     runtimeOnly "com.terraformersmc:modmenu:${modmenu_version}"
     clientRuntimeMods "mezz.jei:jei-${minecraft_version}-fabric:${jei_version}"

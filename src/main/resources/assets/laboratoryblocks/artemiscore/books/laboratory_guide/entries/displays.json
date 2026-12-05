@@ -1,0 +1,20 @@
+{
+  "name": "Screens and Indicators",
+  "category": "laboratoryblocks:fixtures",
+  "icon": "laboratoryblocks:quantum_laboratory_screen",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "artemiscore:spotlight",
+      "item": "laboratoryblocks:quantum_laboratory_screen",
+      "title": "Screens",
+      "text": "Set up a control room with clear, wave, text, or quantum screens. Glowing versions can light the area around the displays."
+    },
+    {
+      "type": "artemiscore:spotlight",
+      "item": "laboratoryblocks:left_indicating_blue_laboratory_block",
+      "title": "Wayfinding",
+      "text": "Use blue, red, or green left- and right-pointing indicator blocks to mark routes at intersections. Repeat the same color along a route so players can follow it."
+    }
+  ]
+}

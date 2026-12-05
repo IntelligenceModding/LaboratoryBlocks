@@ -1,0 +1,6 @@
+{
+  "name": "Lighting",
+  "description": "Add and recover Glowstone Particles.",
+  "icon": "laboratoryblocks:glowstone_particles",
+  "sortnum": 2
+}
