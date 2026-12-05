@@ -36,6 +36,12 @@ public class ModRecipeProvider extends RecipeProvider {
 
     @Override
     public void buildRecipes() {
+        shapeless(RecipeCategory.MISC, ModItems.LABORATORY_GUIDE.get())
+                .requires(Items.BOOK)
+                .requires(ModItems.IRON_SCREW.get())
+                .unlockedBy(getHasName(Items.BOOK), has(Items.BOOK))
+                .save(output);
+
         ModBlockPalettes.BLOCK_ORDER.stream().filter(pair -> pair.dark() != null).forEach(pair -> {
             shapeless(RecipeCategory.BUILDING_BLOCKS, pair.dark().get(), 8)
                     .requires(pair.original().get(), 8)

@@ -1,0 +1,19 @@
+{
+  "name": "Windows and Doors",
+  "category": "laboratoryblocks:fixtures",
+  "icon": "laboratoryblocks:laboratory_glass",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "artemiscore:recipe",
+      "recipe": "laboratoryblocks:laboratory_glass",
+      "text": "Use Laboratory Glass for observation windows or corridors with a view. Place matching glass side by side for a connected surface."
+    },
+    {
+      "type": "artemiscore:spotlight",
+      "item": "laboratoryblocks:glass_laboratory_door",
+      "title": "Access Panels",
+      "text": "Doors and trapdoors come in solid, mesh, and glass styles, with regular and dark finishes. Try solid doors for enclosed rooms and glass doors where you want to see through."
+    }
+  ]
+}
