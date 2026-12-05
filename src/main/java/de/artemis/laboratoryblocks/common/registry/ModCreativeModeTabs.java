@@ -27,6 +27,7 @@ public class ModCreativeModeTabs {
                         .get().asItem().getDefaultInstance())
                 .title(Component.translatable(dark ? "itemGroup.laboratoryblocks.dark" : "itemGroup.laboratoryblocks"))
                 .displayItems((parameters, output) -> {
+                    output.accept(ModItems.LABORATORY_GUIDE.get());
                     output.accept(ModItems.CONFIGURATION_TOOL.get());
                     output.accept(ModItems.IRON_SCREW.get());
                     output.accept(ModItems.GLOWSTONE_PARTICLES.get());

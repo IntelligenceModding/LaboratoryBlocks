@@ -1,0 +1,6 @@
+{
+  "name": "Fixtures",
+  "description": "Fit out corridors, entrances, and control rooms.",
+  "icon": "laboratoryblocks:quantum_laboratory_screen",
+  "sortnum": 1
+}

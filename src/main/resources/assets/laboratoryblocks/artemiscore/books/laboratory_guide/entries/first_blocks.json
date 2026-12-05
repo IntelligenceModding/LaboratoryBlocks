@@ -1,0 +1,36 @@
+{
+  "name": "Your First Blocks",
+  "category": "laboratoryblocks:construction",
+  "icon": "laboratoryblocks:laboratory_block",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "artemiscore:recipe",
+      "recipe": "laboratoryblocks:laboratory_block",
+      "text": "Surround Nether quartz with eight stone to craft eight Laboratory Blocks. Place matching blocks together to see their connected textures."
+    },
+    {
+      "type": "artemiscore:recipe",
+      "recipe": "laboratoryblocks:iron_screw",
+      "text": "One iron ingot and three iron nuggets make sixteen Iron Screws. Keep some for reinforced blocks, fixtures, and the Configuration Tool."
+    },
+    {
+      "type": "artemiscore:recipe",
+      "recipe": "laboratoryblocks:reinforced_laboratory_block",
+      "text": "Combine a Laboratory Block with four Iron Screws to craft two reinforced blocks. Use them to frame large walls and entrances."
+    },
+    {
+      "type": "artemiscore:recipe",
+      "recipe": "laboratoryblocks:laboratory_tiles_from_laboratory_block_stonecutting",
+      "text": "Put a Laboratory Block in a stonecutter to browse the available variants. Use tiles for broad surfaces and pillars to break up long walls."
+    },
+    {
+      "type": "artemiscore:relations",
+      "entries": [
+        "laboratoryblocks:palettes",
+        "laboratoryblocks:windows_and_doors",
+        "laboratoryblocks:glowstone"
+      ]
+    }
+  ]
+}

@@ -36,7 +36,8 @@
     "minecraft": "${minecraft_version_range}",
     "java": ">=21",
     "fabric-api": "${fabric_api_version_range}",
-    "fusion": "${fusion_version_range}"
+    "fusion": "${fusion_version_range}",
+    "artemiscore": ">=0.1"
   },
   "suggests": {
     "modmenu": ">=${modmenu_version}",

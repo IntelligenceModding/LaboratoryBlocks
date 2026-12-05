@@ -1,5 +1,6 @@
 package de.artemis.laboratoryblocks.common.registry;
 
+import de.artemis.artemiscore.book.GuideBookItem;
 import de.artemis.laboratoryblocks.LaboratoryBlocks;
 import de.artemis.laboratoryblocks.common.item.ConfigurationToolItem;
 import net.minecraft.core.Registry;
@@ -57,6 +58,10 @@ public class ModItems {
 
     public static final RegistrySupplier<ConfigurationToolItem> CONFIGURATION_TOOL = register("configuration_tool",
             ConfigurationToolItem::new, properties -> properties.durability(640).rarity(Rarity.UNCOMMON).enchantable(10).repairable(Items.IRON_INGOT));
+
+    public static final RegistrySupplier<GuideBookItem> LABORATORY_GUIDE = register("laboratory_guide",
+            properties -> new GuideBookItem(Identifier.fromNamespaceAndPath(LaboratoryBlocks.MOD_ID, "laboratory_guide"), properties),
+            properties -> properties.stacksTo(1));
 
     private static Identifier id(String path) {
         return Identifier.fromNamespaceAndPath(LaboratoryBlocks.MOD_ID, path);

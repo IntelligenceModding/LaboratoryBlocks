@@ -45,7 +45,10 @@ public class ModLanguageProvider extends FabricLanguageProvider {
         ModDatagenEntries.TRAPDOORS.forEach(trapdoor -> addTrapdoorTranslation(builder, trapdoor));
 
         for (var item : ModItems.ITEMS) {
-            builder.add(item.get(), humanize(item.getId().getPath()));
+            String name = item.equals(ModItems.LABORATORY_GUIDE)
+                    ? "Laboratory Blocks Guide"
+                    : humanize(item.getId().getPath());
+            builder.add(item.get(), name);
         }
     }
 
