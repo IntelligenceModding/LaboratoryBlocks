@@ -64,6 +64,8 @@ tasks.register('syncClientRuntimeMods', Sync) {
     from configurations.clientRuntimeMods
     into layout.projectDirectory.dir('run/client/mods')
     include "jei-${minecraft_version}-fabric-${jei_version}.jar"
+    include "mezz_config-${minecraft_version}-fabric-${mezz_config_version}.jar"
+    include "mezz_config_gui-${minecraft_version}-fabric-${mezz_config_gui_version}.jar"
 }
 
 loom {
@@ -108,6 +110,8 @@ dependencies {
     implementation "maven.modrinth:fusion-connected-textures:${fusion_version}-fabric-mc${fusion_minecraft_version}"
     runtimeOnly "com.terraformersmc:modmenu:${modmenu_version}"
     clientRuntimeMods "mezz.jei:jei-${minecraft_version}-fabric:${jei_version}"
+    clientRuntimeMods "net.mezzdev.config:mezz_config-${minecraft_version}-fabric:${mezz_config_version}"
+    clientRuntimeMods "net.mezzdev.config:mezz_config_gui-${minecraft_version}-fabric:${mezz_config_gui_version}"
 }
 
 tasks.named('runClient') {

@@ -1,13 +1,13 @@
 package de.artemis.laboratoryblocks.common.registry;
 
-import net.minecraft.world.level.block.SoundType;
+import de.artemis.laboratoryblocks.LaboratoryBlocks;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
 
 public class ModSoundTypes {
 
-    public static final SoundType LABORATORY_BLOCK = new SoundType(1.0F, 1.0F,
-            ModSoundEvents.LABORATORY_BLOCK_BREAK.get(),
-            ModSoundEvents.LABORATORY_BLOCK_STEP.get(),
-            ModSoundEvents.LABORATORY_BLOCK_PLACE.get(),
-            ModSoundEvents.LABORATORY_BLOCK_HIT.get(),
-            ModSoundEvents.LABORATORY_BLOCK_FALL.get());
+    public static final ResourceKey<BlockSoundSet> LABORATORY_BLOCK = ResourceKey.create(
+            Registries.BLOCK_SOUND_SET, Identifier.fromNamespaceAndPath(LaboratoryBlocks.MOD_ID, "laboratory_block"));
 }

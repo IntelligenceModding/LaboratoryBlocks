@@ -14,7 +14,7 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.DoorBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.TrapDoorBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
@@ -241,221 +241,221 @@ public class ModBlocks {
 
     public static final RegistrySupplier<LaboratoryBlock> OAK_LABORATORY_FLOOR = register("oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_OAK_LABORATORY_FLOOR = register("glowing_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> OAK_LABORATORY_TILES = register("oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_OAK_LABORATORY_TILES = register("glowing_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> SPRUCE_LABORATORY_FLOOR = register("spruce_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_SPRUCE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_SPRUCE_LABORATORY_FLOOR = register("glowing_spruce_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.SPRUCE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> SPRUCE_LABORATORY_TILES = register("spruce_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_SPRUCE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_SPRUCE_LABORATORY_TILES = register("glowing_spruce_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.SPRUCE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> POPLAR_LABORATORY_FLOOR = register("poplar_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_POPLAR_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_POPLAR_LABORATORY_FLOOR = register("glowing_poplar_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.POPLAR_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> POPLAR_LABORATORY_TILES = register("poplar_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_POPLAR_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_POPLAR_LABORATORY_TILES = register("glowing_poplar_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.POPLAR_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> BIRCH_LABORATORY_FLOOR = register("birch_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_BIRCH_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_BIRCH_LABORATORY_FLOOR = register("glowing_birch_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.BIRCH_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> BIRCH_LABORATORY_TILES = register("birch_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_BIRCH_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_BIRCH_LABORATORY_TILES = register("glowing_birch_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.BIRCH_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_OAK_LABORATORY_FLOOR = register("dark_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_OAK_LABORATORY_FLOOR = register("glowing_dark_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_OAK_LABORATORY_TILES = register("dark_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_OAK_LABORATORY_TILES = register("glowing_dark_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> PALE_OAK_LABORATORY_FLOOR = register("pale_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_PALE_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_PALE_OAK_LABORATORY_FLOOR = register("glowing_pale_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.PALE_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> PALE_OAK_LABORATORY_TILES = register("pale_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_PALE_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_PALE_OAK_LABORATORY_TILES = register("glowing_pale_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.PALE_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> JUNGLE_LABORATORY_FLOOR = register("jungle_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_JUNGLE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_JUNGLE_LABORATORY_FLOOR = register("glowing_jungle_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.JUNGLE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> JUNGLE_LABORATORY_TILES = register("jungle_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_JUNGLE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_JUNGLE_LABORATORY_TILES = register("glowing_jungle_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.JUNGLE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> ACACIA_LABORATORY_FLOOR = register("acacia_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_ACACIA_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_ACACIA_LABORATORY_FLOOR = register("glowing_acacia_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.ACACIA_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> ACACIA_LABORATORY_TILES = register("acacia_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_ACACIA_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_ACACIA_LABORATORY_TILES = register("glowing_acacia_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.ACACIA_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> MANGROVE_LABORATORY_FLOOR = register("mangrove_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_MANGROVE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_MANGROVE_LABORATORY_FLOOR = register("glowing_mangrove_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.MANGROVE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> MANGROVE_LABORATORY_TILES = register("mangrove_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_MANGROVE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_MANGROVE_LABORATORY_TILES = register("glowing_mangrove_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.MANGROVE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> CHERRY_LABORATORY_FLOOR = register("cherry_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_CHERRY_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.CHERRY_WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.CHERRY_WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_CHERRY_LABORATORY_FLOOR = register("glowing_cherry_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.CHERRY_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.CHERRY_WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.CHERRY_WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> CHERRY_LABORATORY_TILES = register("cherry_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_CHERRY_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.CHERRY_WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.CHERRY_WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_CHERRY_LABORATORY_TILES = register("glowing_cherry_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.CHERRY_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.CHERRY_WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.CHERRY_WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> BAMBOO_LABORATORY_FLOOR = register("bamboo_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_BAMBOO_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.BAMBOO_WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.BAMBOO_WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_BAMBOO_LABORATORY_FLOOR = register("glowing_bamboo_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.BAMBOO_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.BAMBOO_WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.BAMBOO_WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> BAMBOO_LABORATORY_TILES = register("bamboo_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_BAMBOO_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.BAMBOO_WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.BAMBOO_WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_BAMBOO_LABORATORY_TILES = register("glowing_bamboo_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.BAMBOO_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.BAMBOO_WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.BAMBOO_WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> CRIMSON_LABORATORY_FLOOR = register("crimson_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_CRIMSON_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_CRIMSON_LABORATORY_FLOOR = register("glowing_crimson_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.CRIMSON_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> CRIMSON_LABORATORY_TILES = register("crimson_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_CRIMSON_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_CRIMSON_LABORATORY_TILES = register("glowing_crimson_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.CRIMSON_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> WARPED_LABORATORY_FLOOR = register("warped_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_WARPED_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_WARPED_LABORATORY_FLOOR = register("glowing_warped_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.WARPED_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> WARPED_LABORATORY_TILES = register("warped_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_WARPED_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_WARPED_LABORATORY_TILES = register("glowing_warped_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.WARPED_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(state -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(state -> 14));
 
     public static final RegistrySupplier<LaboratoryGlassBlock> LABORATORY_GLASS = register("laboratory_glass",
             properties -> new LaboratoryGlassBlock(() -> ModBlocks.GLOWING_LABORATORY_GLASS.get(), properties),
-            properties -> properties.strength(0.3F).sound(SoundType.GLASS).noOcclusion()
+            properties -> properties.strength(0.3F).sound(BlockSoundSets.GLASS).noOcclusion()
                     .isValidSpawn(ModBlocks::never).isRedstoneConductor(ModBlocks::never)
                     .isSuffocating(ModBlocks::never).isViewBlocking((state, level, pos, bounds) -> false));
 
     public static final RegistrySupplier<LaboratoryGlassBlock> GLOWING_LABORATORY_GLASS = register("glowing_laboratory_glass",
             properties -> new LaboratoryGlassBlock(() -> ModBlocks.LABORATORY_GLASS.get(), properties),
-            properties -> properties.strength(0.3F).sound(SoundType.GLASS).noOcclusion()
+            properties -> properties.strength(0.3F).sound(BlockSoundSets.GLASS).noOcclusion()
                     .isValidSpawn(ModBlocks::never).isRedstoneConductor(ModBlocks::never)
                     .isSuffocating(ModBlocks::never).isViewBlocking((state, level, pos, bounds) -> false).lightLevel(state -> 14));
 
@@ -605,221 +605,221 @@ public class ModBlocks {
 
     public static final RegistrySupplier<LaboratoryBlock> DARKENED_OAK_LABORATORY_FLOOR = register("darkened_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARKENED_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARKENED_OAK_LABORATORY_FLOOR = register("glowing_darkened_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARKENED_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARKENED_OAK_LABORATORY_TILES = register("darkened_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARKENED_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARKENED_OAK_LABORATORY_TILES = register("glowing_darkened_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARKENED_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_SPRUCE_LABORATORY_FLOOR = register("dark_spruce_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_SPRUCE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_SPRUCE_LABORATORY_FLOOR = register("glowing_dark_spruce_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_SPRUCE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_SPRUCE_LABORATORY_TILES = register("dark_spruce_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_SPRUCE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_SPRUCE_LABORATORY_TILES = register("glowing_dark_spruce_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_SPRUCE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_POPLAR_LABORATORY_FLOOR = register("dark_poplar_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_POPLAR_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_POPLAR_LABORATORY_FLOOR = register("glowing_dark_poplar_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_POPLAR_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_POPLAR_LABORATORY_TILES = register("dark_poplar_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_POPLAR_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_POPLAR_LABORATORY_TILES = register("glowing_dark_poplar_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_POPLAR_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_BIRCH_LABORATORY_FLOOR = register("dark_birch_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_BIRCH_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_BIRCH_LABORATORY_FLOOR = register("glowing_dark_birch_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_BIRCH_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_BIRCH_LABORATORY_TILES = register("dark_birch_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_BIRCH_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_BIRCH_LABORATORY_TILES = register("glowing_dark_birch_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_BIRCH_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_DARK_OAK_LABORATORY_FLOOR = register("dark_dark_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_DARK_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_DARK_OAK_LABORATORY_FLOOR = register("glowing_dark_dark_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_DARK_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_DARK_OAK_LABORATORY_TILES = register("dark_dark_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_DARK_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_DARK_OAK_LABORATORY_TILES = register("glowing_dark_dark_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_DARK_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_PALE_OAK_LABORATORY_FLOOR = register("dark_pale_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_PALE_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_PALE_OAK_LABORATORY_FLOOR = register("glowing_dark_pale_oak_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_PALE_OAK_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_PALE_OAK_LABORATORY_TILES = register("dark_pale_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_PALE_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_PALE_OAK_LABORATORY_TILES = register("glowing_dark_pale_oak_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_PALE_OAK_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_JUNGLE_LABORATORY_FLOOR = register("dark_jungle_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_JUNGLE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_JUNGLE_LABORATORY_FLOOR = register("glowing_dark_jungle_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_JUNGLE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_JUNGLE_LABORATORY_TILES = register("dark_jungle_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_JUNGLE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_JUNGLE_LABORATORY_TILES = register("glowing_dark_jungle_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_JUNGLE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_ACACIA_LABORATORY_FLOOR = register("dark_acacia_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_ACACIA_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_ACACIA_LABORATORY_FLOOR = register("glowing_dark_acacia_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_ACACIA_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_ACACIA_LABORATORY_TILES = register("dark_acacia_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_ACACIA_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_ACACIA_LABORATORY_TILES = register("glowing_dark_acacia_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_ACACIA_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_MANGROVE_LABORATORY_FLOOR = register("dark_mangrove_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_MANGROVE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_MANGROVE_LABORATORY_FLOOR = register("glowing_dark_mangrove_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_MANGROVE_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_MANGROVE_LABORATORY_TILES = register("dark_mangrove_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_MANGROVE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_MANGROVE_LABORATORY_TILES = register("glowing_dark_mangrove_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_MANGROVE_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_CHERRY_LABORATORY_FLOOR = register("dark_cherry_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_CHERRY_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.CHERRY_WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.CHERRY_WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_CHERRY_LABORATORY_FLOOR = register("glowing_dark_cherry_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_CHERRY_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.CHERRY_WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.CHERRY_WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_CHERRY_LABORATORY_TILES = register("dark_cherry_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_CHERRY_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.CHERRY_WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.CHERRY_WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_CHERRY_LABORATORY_TILES = register("glowing_dark_cherry_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_CHERRY_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.CHERRY_WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.CHERRY_WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_BAMBOO_LABORATORY_FLOOR = register("dark_bamboo_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_BAMBOO_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.BAMBOO_WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.BAMBOO_WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_BAMBOO_LABORATORY_FLOOR = register("glowing_dark_bamboo_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_BAMBOO_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.BAMBOO_WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.BAMBOO_WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_BAMBOO_LABORATORY_TILES = register("dark_bamboo_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_BAMBOO_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.BAMBOO_WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.BAMBOO_WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_BAMBOO_LABORATORY_TILES = register("glowing_dark_bamboo_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_BAMBOO_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.BAMBOO_WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.BAMBOO_WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_CRIMSON_LABORATORY_FLOOR = register("dark_crimson_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_CRIMSON_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_CRIMSON_LABORATORY_FLOOR = register("glowing_dark_crimson_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_CRIMSON_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_CRIMSON_LABORATORY_TILES = register("dark_crimson_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_CRIMSON_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_CRIMSON_LABORATORY_TILES = register("glowing_dark_crimson_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_CRIMSON_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_WARPED_LABORATORY_FLOOR = register("dark_warped_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_WARPED_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_WARPED_LABORATORY_FLOOR = register("glowing_dark_warped_laboratory_floor",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_WARPED_LABORATORY_FLOOR.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryBlock> DARK_WARPED_LABORATORY_TILES = register("dark_warped_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.GLOWING_DARK_WARPED_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD));
 
     public static final RegistrySupplier<LaboratoryBlock> GLOWING_DARK_WARPED_LABORATORY_TILES = register("glowing_dark_warped_laboratory_tiles",
             properties -> new LaboratoryBlock(() -> ModBlocks.DARK_WARPED_LABORATORY_TILES.get(), properties),
-            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(SoundType.WOOD).lightLevel(_ -> 14));
+            properties -> properties.ignitedByLava().strength(2.5F, 3.0F).sound(BlockSoundSets.WOOD).lightLevel(_ -> 14));
 
     public static final RegistrySupplier<LaboratoryGlassBlock> DARK_LABORATORY_GLASS = register("dark_laboratory_glass",
             properties -> new LaboratoryGlassBlock(() -> ModBlocks.GLOWING_DARK_LABORATORY_GLASS.get(), properties),
-            properties -> properties.strength(0.3F).sound(SoundType.GLASS).noOcclusion()
+            properties -> properties.strength(0.3F).sound(BlockSoundSets.GLASS).noOcclusion()
                     .isValidSpawn(ModBlocks::never).isRedstoneConductor(ModBlocks::never)
                     .isSuffocating(ModBlocks::never).isViewBlocking((_, _, _, _) -> false));
 
     public static final RegistrySupplier<LaboratoryGlassBlock> GLOWING_DARK_LABORATORY_GLASS = register("glowing_dark_laboratory_glass",
             properties -> new LaboratoryGlassBlock(() -> ModBlocks.DARK_LABORATORY_GLASS.get(), properties),
-            properties -> properties.strength(0.3F).sound(SoundType.GLASS).noOcclusion()
+            properties -> properties.strength(0.3F).sound(BlockSoundSets.GLASS).noOcclusion()
                     .isValidSpawn(ModBlocks::never).isRedstoneConductor(ModBlocks::never)
                     .isSuffocating(ModBlocks::never).isViewBlocking((_, _, _, _) -> false).lightLevel(_ -> 14));
     private static Identifier id(String path) {

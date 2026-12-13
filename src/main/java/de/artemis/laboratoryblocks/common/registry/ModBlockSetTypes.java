@@ -6,7 +6,6 @@ import net.minecraft.world.level.block.state.properties.BlockSetType;
 public class ModBlockSetTypes {
 
     public static final BlockSetType LABORATORY = new BlockSetType(
-            "laboratory",
             true,
             true,
             true,

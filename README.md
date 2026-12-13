@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Minecraft-26.3-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 26.3">
+  <img src="https://img.shields.io/badge/Minecraft-26.4-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 26.4">
   &nbsp;&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Loader-Fabric-DBB69C?style=for-the-badge" alt="Fabric">
 </p>
