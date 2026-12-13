@@ -1,0 +1,7 @@
+{
+  "break_sound": "laboratoryblocks:laboratory_block_break",
+  "fall_sound": "laboratoryblocks:laboratory_block_fall",
+  "hit_sound": "laboratoryblocks:laboratory_block_hit",
+  "place_sound": "laboratoryblocks:laboratory_block_place",
+  "step_sound": "laboratoryblocks:laboratory_block_step"
+}

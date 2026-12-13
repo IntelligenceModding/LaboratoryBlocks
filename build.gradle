@@ -103,7 +103,7 @@ configurations {
 }
 
 dependencies {
-    implementation 'de.artemis.artemiscore:artemiscore:0.1-neoforge-mc26.3'
+    implementation 'de.artemis.artemiscore:artemiscore:0.1-neoforge-mc26.4'
     implementation("maven.modrinth:fusion-connected-textures:${fusion_version}-neoforge-mc${fusion_minecraft_version}")
     localRuntime("mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}")
 }

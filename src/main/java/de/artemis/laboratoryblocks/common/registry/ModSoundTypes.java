@@ -1,13 +1,13 @@
 package de.artemis.laboratoryblocks.common.registry;
 
-import net.neoforged.neoforge.common.util.DeferredSoundType;
+import de.artemis.laboratoryblocks.LaboratoryBlocks;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
 
 public class ModSoundTypes {
 
-    public static final DeferredSoundType LABORATORY_BLOCK = new DeferredSoundType(1.0F, 1.0F,
-            ModSoundEvents.LABORATORY_BLOCK_BREAK,
-            ModSoundEvents.LABORATORY_BLOCK_STEP,
-            ModSoundEvents.LABORATORY_BLOCK_PLACE,
-            ModSoundEvents.LABORATORY_BLOCK_HIT,
-            ModSoundEvents.LABORATORY_BLOCK_FALL);
+    public static final ResourceKey<BlockSoundSet> LABORATORY_BLOCK = ResourceKey.create(
+            Registries.BLOCK_SOUND_SET, Identifier.fromNamespaceAndPath(LaboratoryBlocks.MOD_ID, "laboratory_block"));
 }

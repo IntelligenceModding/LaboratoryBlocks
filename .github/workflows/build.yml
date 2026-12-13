@@ -15,6 +15,15 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
+        with:
+          path: LaboratoryBlocks
+
+      - name: Checkout ArtemisCore
+        uses: actions/checkout@v6
+        with:
+          repository: DoomedArtemis/ArtemisCore
+          ref: 26.4-neoforge
+          path: ArtemisCore
 
       - name: Setup JDK 25
         uses: actions/setup-java@v5
@@ -25,8 +34,15 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v6
 
-      - name: Make Gradle wrapper executable
-        run: chmod +x gradlew
+      - name: Make Gradle wrappers executable
+        run: |
+          chmod +x LaboratoryBlocks/gradlew
+          chmod +x ArtemisCore/gradlew
+
+      - name: Publish ArtemisCore to local repository
+        working-directory: ArtemisCore
+        run: ./gradlew publishMavenJavaPublicationToLocalDevelopmentRepository
 
       - name: Build with Gradle
+        working-directory: LaboratoryBlocks
         run: ./gradlew build

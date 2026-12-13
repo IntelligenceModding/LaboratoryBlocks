@@ -4,18 +4,21 @@ import de.artemis.laboratoryblocks.common.particle.ApplyingGlowstoneParticle;
 import de.artemis.laboratoryblocks.common.particle.RemovingModifierParticle;
 import de.artemis.laboratoryblocks.common.registry.ModParticles;
 import net.neoforged.api.distmarker.Dist;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.neoforge.client.event.RegisterParticleProvidersEvent;
+import net.neoforged.neoforge.client.registries.DependentDeferredRegister;
 
 @Mod(value = LaboratoryBlocks.MOD_ID, dist = Dist.CLIENT)
-@EventBusSubscriber(modid = LaboratoryBlocks.MOD_ID, value = Dist.CLIENT)
 public class LaboratoryBlocksClient {
+    private static final DependentDeferredRegister.ParticleProviders PARTICLE_PROVIDERS =
+            DependentDeferredRegister.createParticleProviders(LaboratoryBlocks.MOD_ID);
 
-    @SubscribeEvent
-    public static void registerParticleFactories(RegisterParticleProvidersEvent event) {
-        event.registerSpriteSet(ModParticles.APPLYING_GLOWSTONE_PARTICLE.get(), ApplyingGlowstoneParticle.Provider::new);
-        event.registerSpriteSet(ModParticles.REMOVING_MODIFIER_PARTICLE.get(), RemovingModifierParticle.Provider::new);
+    static {
+        PARTICLE_PROVIDERS.registerSpriteRegistration(ModParticles.APPLYING_GLOWSTONE_PARTICLE, ApplyingGlowstoneParticle.Provider::new);
+        PARTICLE_PROVIDERS.registerSpriteRegistration(ModParticles.REMOVING_MODIFIER_PARTICLE, RemovingModifierParticle.Provider::new);
+    }
+
+    public LaboratoryBlocksClient(IEventBus modEventBus) {
+        PARTICLE_PROVIDERS.register(modEventBus);
     }
 }
